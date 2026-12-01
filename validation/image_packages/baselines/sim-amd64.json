@@ -576,6 +576,7 @@
     "valgrind",
     "vc",
     "vdt",
+    "vecmem",
     "which",
     "whizard",
     "xerces-c",
@@ -595,10 +596,10 @@
       "arrd3bkkkhlymcsus6issv3ic7gjulmi"
     ],
     "acorn": [
-      "ulvmssknhvakknilu37hx722ownyzaqq"
+      "6i64gxrsidp74ijrslhucddqfw7txk2e"
     ],
     "acts": [
-      "tdgflkzxv2hf3ijjdkos6gpiau3xwxl5"
+      "e2zslfh4n3l24p73236nvsxjpc5afsyd"
     ],
     "aida": [
       "r642yn3ivetaenemii4yyz7fmzocpwy7"
@@ -643,16 +644,16 @@
       "hfl3snn2fmadr7w4ixdtz3vmuadrnzyj"
     ],
     "dd4hep": [
-      "urjaew2y3hprrs7eqdnxn4adbcb5wenq"
+      "g74olm27eetzj6gxy53aia6v4ydnmtus"
     ],
     "delphes": [
-      "jfdmykxpycrewwur6orf33345arpms2d"
+      "c4qes6nhxtrxkolfcxxkamwypy7xw65k"
     ],
     "dlpack": [
       "dhwyl4shwvyzuundwwkm2panncodp5rw"
     ],
     "edm4hep": [
-      "46d2t76pbefwi6byjcyfxjofvu7ilnrg"
+      "wvlyydmyqbdxvjiqfepgh7mqh62svsjk"
     ],
     "eigen": [
       "gq2h6koah7h7grd6o3ss3algzrjkx7v5"
@@ -811,31 +812,31 @@
       "3hdqxtotttz6ey2lspmuphgrwl32ozau"
     ],
     "k4actstracking": [
-      "qnwo53zgmfrwi6xbe6ns4vwqk2ndrs7q"
+      "w77mvmfyeyugpkwu5onltx5gh63emtha"
     ],
     "k4clue": [
-      "dpajkzwqfwxe5v64774k6pc2htvj4i7h"
+      "rq4rnvghlpd3dd676ugylyxbrn45gfcs"
     ],
     "k4fwcore": [
-      "akolumdmk6fjayscav6dowzl2ku5ppaf"
+      "qr7t72gy54xlvzktxjrdolum4mtkej67"
     ],
     "k4gaudipandora": [
-      "jw5gtkdwjuvhnaa5e2cckpokjtkusyes"
+      "vqzd6cca22z4uzxi2dnvrmocbw4zafgq"
     ],
     "k4geo": [
-      "m4b3zvrc3ivno2rrrjtd5n7fgd7s4oct"
+      "w662jauwdkfau6u54ncxsna7zi4vs4pc"
     ],
     "k4reccalorimeter": [
-      "p5ty6d2siouti4qcheee5kydrzesgpxd"
+      "bd4drq5udlfwy3i66xevk53aucmnbg5m"
     ],
     "k4reco": [
-      "ruagoj3ohauzf34dedhwaesyjly5sgdl"
+      "jnq7kpjhh34ukiigvdjylammb5gaais2"
     ],
     "k4rectracker": [
-      "wuefmvnerdofurdk3zxcnrvlualdtosh"
+      "ojb2xeb5zdubnzkxwdbff5yqqwmq4ucs"
     ],
     "k4simgeant4": [
-      "du5amv34k7kwydhiscggjwv3czyoljfy"
+      "jxjaiy55bgugq4lzs3xvi6jescosatvx"
     ],
     "kbproto": [
       "v7qqntuwpai3qs2jhrnpnitspaqbsarf"
@@ -844,7 +845,7 @@
       "k3b7pxbyymwygd33ukxjshvxninbpjo5"
     ],
     "lccontent": [
-      "qqstiqa5kg7qeynorkjxhj7jafqlkc6r"
+      "iqv7htkurayxh6gsic2ctul2ebk3i6z5"
     ],
     "lhapdf": [
       "4if2d4mjewz7bh6ooxutrx7uo2y7kr4m"
@@ -958,8 +959,11 @@
       "xo5dknfvxbnm5qxjfxhu4kydjqmdomhz"
     ],
     "mucoll-stack": [
-      "cwml7wu5pfa5fcjjar5fobbhjcaffv3s",
-      "rkmm6i3iflfullr2rjwqvp3bv7xiigqu"
+      "ecxj42n4pfuzza3jlblnf7hkrkzgmwgb",
+      "muxidbak4fobxz33r3uvi3j25fi3s26h"
+    ],
+    "muoncvxddigitiser": [
+      "4nyfcz5zcu6drvbnxrvgz7l526dcujhu"
     ],
     "ncurses": [
       "5oh5qpdzakdilcdmdenpnhdhx5s6cato"
@@ -1070,7 +1074,7 @@
       "yqrd7q2avoomemof56bhtsd6ourmkii2"
     ],
     "py-class-resolver": [
-      "s57acjm2h7rnuony2fisghvj533w2t7i"
+      "rntkeguzuwxd5yp7jdmnpua7vlsftxwl"
     ],
     "py-click": [
       "kddnr55wryph6d3ihrddftmki5ujmqej"
@@ -1085,7 +1089,7 @@
       "mlzbisuhpmbkap6faxscmptq22dlmrpi"
     ],
     "py-cramjam": [
-      "jf2mdewt3a6kzqqvq2lrmrmng2bz5foa"
+      "ns3wwbslsolbqo2jz7mhfik7xra3gthc"
     ],
     "py-cycler": [
       "5gaeemdmettjzdith5lv5vrcs526migq"
@@ -1163,7 +1167,7 @@
       "pejis5w3zdtdrpdv2w5b2cqq4tv2zzcd"
     ],
     "py-narwhals": [
-      "yovjfcwribn6lyicwzdzpdw6g4navrio"
+      "xugsdimo4mvmdobonsx4kzo4x24avx6o"
     ],
     "py-networkx": [
       "kywwvxl2derllv5unlqtgvxts4t4ihzk"
@@ -1247,7 +1251,7 @@
       "e2hy4uvltlrpmilspzz6i44d4mmv2rcc"
     ],
     "py-scikit-learn": [
-      "avj2nz4ebffdg5rbu4qir2tfky6hjkla"
+      "udzl2i7zxuskprtihesogll5anhhbkss"
     ],
     "py-scipy": [
       "dcifajetzt72kd6h5ft3c5upnpxvb5fo"
@@ -1274,7 +1278,7 @@
       "u63frmgtkxreubtxic63vyqlx7tnxjio"
     ],
     "py-torch-geometric": [
-      "csnsk37trz2qbbfjpy22hhnck45dyyro"
+      "lsp7jqembsznrjy6sdzpju3u4kpfxgri"
     ],
     "py-torch-scatter": [
       "oicspmajwjndwjhk4dfzarg2hl2bscbw"
@@ -1295,7 +1299,7 @@
       "juynqckv2qnzk4mzxgvvpd64x3sw4da7"
     ],
     "py-uproot": [
-      "yebuhnjyxhhchz6poup4knldkwyj5d5h"
+      "7ti4vhssmbasxpfadvke74fcjec5g6oc"
     ],
     "py-urllib3": [
       "qgz2ohzoexi7qmkaoa657hqxnzorheze"
@@ -1386,6 +1390,9 @@
     ],
     "vdt": [
       "k4y4fcwb6e5lmkl2xr3q4abu2imvcic3"
+    ],
+    "vecmem": [
+      "jzfh73iop3mbrv4c5qxaegzdqrm4diao"
     ],
     "which": [
       "lrg5oygejwqpmqmr7aph3jcpch76znj7"
