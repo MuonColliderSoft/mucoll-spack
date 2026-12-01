@@ -30,8 +30,9 @@ the `00-08` tag and fixes the sim build against the current `acts` and `delphes`
   - The first barrel layer of the outer tracker gets its own material receiver
     ([key4hep/k4ActsTracking#154](https://github.com/key4hep/k4ActsTracking/pull/154)): MAIA
     material maps made with `00-07` no longer load and have to be regenerated.
-- **`.cherry-pick` no longer adds `k4geo@00-27`**: key4hep-spack has it now. It still adds
-  `edm4hep@1.3`, which spack-packages does not have yet.
+- **`edm4hep@1.3.1`** (was `1.3`): small fixes, same `podio@1.7:` requirement.
+- **`.cherry-pick` no longer adds `k4geo@00-27`**: key4hep-spack has it now. It adds
+  `edm4hep@1.3.1` (instead of `1.3`), which spack-packages does not have yet.
 - **Zenodo archive is manual only** ([#117](https://github.com/MuonColliderSoft/mucoll-spack/pull/117)).
   The `Archive release on Zenodo` workflow runs only when started by hand with the release tag;
   publishing a release no longer starts the archive.
