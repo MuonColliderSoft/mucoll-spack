@@ -10,6 +10,64 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/).
 
 ---
 
+## [v3.3] — 2026-12-01
+
+Fourth release of the **3.x series** (`mucoll-stack@3.3`). It moves `k4actstracking` from `main` to
+the `00-08` tag and fixes the sim build against the current `acts` and `delphes` heads.
+
+### Changed
+- **`k4actstracking@00-08`** (was `main`). The tag includes
+  [key4hep/k4ActsTracking#160](https://github.com/key4hep/k4ActsTracking/pull/160), so it builds
+  against ACTS `main`. Highlights since `00-07`:
+  - `GNNTrackFinder`: `WalkBestPredecessor` and `MinMeanEdgeScore` options for `"cc-and-walk"`
+    track building ([key4hep/k4ActsTracking#162](https://github.com/key4hep/k4ActsTracking/pull/162)).
+  - New `GreedyAmbiguityResolutionAlg`, `UnusedHitsAlg` and `SplitTrackRemovalAlg`
+    ([key4hep/k4ActsTracking#156](https://github.com/key4hep/k4ActsTracking/pull/156),
+    [#157](https://github.com/key4hep/k4ActsTracking/pull/157)).
+  - Seeding fixes: space-point rho variance, optional mini-doublet requirement on double layers
+    ([key4hep/k4ActsTracking#163](https://github.com/key4hep/k4ActsTracking/pull/163),
+    [#167](https://github.com/key4hep/k4ActsTracking/pull/167)).
+  - The first barrel layer of the outer tracker gets its own material receiver
+    ([key4hep/k4ActsTracking#154](https://github.com/key4hep/k4ActsTracking/pull/154)): MAIA
+    material maps made with `00-07` no longer load and have to be regenerated.
+- **`edm4hep@1.3.1`** (was `1.3`): small fixes, same `podio@1.7:` requirement.
+- **`.cherry-pick` no longer adds `k4geo@00-27`**: key4hep-spack has it now. It adds
+  `edm4hep@1.3.1` (instead of `1.3`), which spack-packages does not have yet.
+- **Zenodo archive is manual only** ([#117](https://github.com/MuonColliderSoft/mucoll-spack/pull/117)).
+  The `Archive release on Zenodo` workflow runs only when started by hand with the release tag;
+  publishing a release no longer starts the archive.
+
+### Fixed
+- **`import pythia8` works** in stacks built with `+gen`
+  ([#119](https://github.com/MuonColliderSoft/mucoll-spack/pull/119)). `pythia8+python` installs its
+  module as `lib/pythia8.so` rather than under `site-packages`, so the stack setup now adds the
+  pythia8 `lib` directory to `PYTHONPATH`.
+- **The sim build works with the current `acts@main` and `delphes@master`**
+  ([#120](https://github.com/MuonColliderSoft/mucoll-spack/pull/120)).
+  - New `acts` overlay that depends on `vecmem@1.28.0:` for `@main +gnn`. Since
+    [acts-project/acts#6302](https://github.com/acts-project/acts/pull/6302) the GNN plugin sets up
+    vecmem, but the builtin recipe only depends on it for `+traccc`.
+  - New `delphes` overlay that, for `@master`, depends on `nlohmann-json` and adds its include
+    directory to the `display7` dictionary. Delphes now builds the EVE7 web display when ROOT has
+    `+root7+webgui`, and `ROOT/REveElement.hxx` includes `nlohmann/json.hpp`, which was not on
+    `ROOT_INCLUDE_DIRS`.
+
+### Still tracking a branch
+Unchanged from v3.2 except for `k4actstracking`, which is now tagged:
+
+- `k4fwcore@main`: the latest tag (`1.8`) does not have the `OverlayTiming` fix
+  ([key4hep/k4FWCore#447](https://github.com/key4hep/k4FWCore/pull/447)).
+- `k4reco@main`: `0.5.0` predates [key4hep/k4Reco#74](https://github.com/key4hep/k4Reco/pull/74) and
+  [key4hep/k4Reco#75](https://github.com/key4hep/k4Reco/pull/75).
+- `k4gaudipandora@main`: `0.5.0` predates
+  [key4hep/k4GaudiPandora#51](https://github.com/key4hep/k4GaudiPandora/pull/51).
+- `acts@main`: `k4actstracking@00-08` needs ACTS `>= 48.5.0` or `main`, and spack-packages only
+  knows `acts@46.8.1`.
+- `dd4hep@master`: `1.38` predates the C++23 CI and fixes such as the HepMC3 reader vertex units.
+- `delphes@master`: spack-packages only has `3.5.0`, which predates the fixes for newer ROOT.
+
+---
+
 ## [v3.2] — 2026-11-18
 
 Third release of the **3.x series** (`mucoll-stack@3.2`). It moves the whole stack to **C++23 built
